@@ -105,3 +105,5 @@ folder-watch/
 ## License
 
 MIT — feel free to use and modify.
+
+*Documentacao gerada em 2024*
